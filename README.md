@@ -250,5 +250,5 @@ Finalmente, esta actividad permitió afianzar buenas prácticas de desarrollo en
 Link del video en YouTube:
 
 ```txt
-falta el video por que lo voy arealizar despues
+https://youtu.be/hUUTCFcTSSw
 ```
